@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Markdown Editor</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="vendor/marked.min.js"></script>
+    <script src="vendor/purify.min.js"></script>
+  </head>
+  <body>
+    <div id="toolbar">
+      <div class="group">
+        <button data-cmd="open" title="Open (Ctrl+O)">Open</button>
+        <button data-cmd="save" title="Save (Ctrl+S)">Save</button>
+        <button data-cmd="saveAs" title="Save As (Ctrl+Shift+S)">Save As</button>
+      </div>
+      <div class="group">
+        <button data-cmd="exportHtml">Export HTML</button>
+        <button data-cmd="print" title="Print / Save as PDF (Ctrl+P)">PDF</button>
+      </div>
+      <div class="group">
+        <button data-wrap="**|**" title="Bold (Ctrl+B)"><b>B</b></button>
+        <button data-wrap="*|*" title="Italic (Ctrl+I)"><i>I</i></button>
+        <button data-wrap="`|`" title="Code">&lt;/&gt;</button>
+        <button data-wrap="[|](url)" title="Link">Link</button>
+        <button data-prefix="# " title="Heading">H</button>
+        <button data-prefix="- " title="List">&bull;</button>
+      </div>
+      <span id="filename">untitled</span>
+    </div>
+
+    <div id="split">
+      <textarea id="editor" spellcheck="false" placeholder="# Write markdown here…"></textarea>
+      <div id="preview" class="markdown-body"></div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
